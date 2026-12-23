@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (3095 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (3096 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-dd207/
 
@@ -3072,6 +3072,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Toulon (Francia) vs Vila Verde (Portugal): Vila Verde (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-toulon-fr-vs-vila-verde-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-toulon-fr-vs-vila-verde-pt> |
 | [Venta en Toulon (Francia) vs Vila do Conde (Portugal): Vila do Conde (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-toulon-fr-vs-vila-do-conde-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-toulon-fr-vs-vila-do-conde-pt> |
 | [Venta en Toulon (Francia) vs Villa la Angostura (Argentina): Villa la Angostura (Argentina) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-toulon-fr-vs-villa-la-angostura-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-toulon-fr-vs-villa-la-angostura-ar> |
+| [Venta en Toulon (Francia) vs Villeurbanne (Francia): Villeurbanne (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-toulon-vs-villeurbanne.html) | <https://www.aptologia.com/estudios/comparar-venta-toulon-vs-villeurbanne> |
 | [Venta en Toulon (Francia) vs Zapallar (Chile): Zapallar (Chile) es 3,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-toulon-fr-vs-zapallar-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-toulon-fr-vs-zapallar-cl> |
 | [Venta en Toulon (Francia) vs Zapopan (México): Zapopan (México) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-toulon-fr-vs-zapopan-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-toulon-fr-vs-zapopan-mx> |
 | [Venta en Toulon (Francia) vs Zaragoza (España): Zaragoza (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-toulon-fr-vs-zaragoza-es.html) | <https://www.aptologia.com/estudios/comparar-venta-toulon-fr-vs-zaragoza-es> |

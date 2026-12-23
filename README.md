@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (4356 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (4357 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-dd207/
 
@@ -1914,6 +1914,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Carcassonne (Francia) vs Odemira (Portugal): Odemira (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-carcassonne-fr-vs-odemira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-odemira-pt> |
 | [Venta en Carcassonne (Francia) vs Oeiras (Portugal): Oeiras (Portugal) es 3,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-carcassonne-fr-vs-oeiras-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-oeiras-pt> |
 | [Venta en Carcassonne (Francia) vs Palencia (España): Carcassonne (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-carcassonne-fr-vs-palencia-es.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-palencia-es> |
+| [Venta en Carcassonne (Francia) vs Palmela (Portugal): Palmela (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-carcassonne-fr-vs-palmela-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-palmela-pt> |
 | [Venta en Carcassonne (Francia) vs Papudo (Chile): Papudo (Chile) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-carcassonne-fr-vs-papudo-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-papudo-cl> |
 | [Venta en Carcassonne (Francia) vs Paraná (Argentina): Carcassonne (Francia) es 3,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-carcassonne-fr-vs-parana-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-parana-ar> |
 | [Venta en Carcassonne (Francia) vs Paulínia (Brasil): Carcassonne (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-carcassonne-fr-vs-paulinia-br.html) | <https://www.aptologia.com/estudios/comparar-venta-carcassonne-fr-vs-paulinia-br> |

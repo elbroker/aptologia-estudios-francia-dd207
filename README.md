@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (5241 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (5242 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-dd207/
 
@@ -2828,6 +2828,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Fréjus (Francia) vs Tavira (Portugal): Tavira (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-frejus-fr-vs-tavira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-frejus-fr-vs-tavira-pt> |
 | [Venta en Fréjus (Francia) vs Tomelloso (España): Fréjus (Francia) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-frejus-fr-vs-tomelloso-es.html) | <https://www.aptologia.com/estudios/comparar-venta-frejus-fr-vs-tomelloso-es> |
 | [Venta en Fréjus (Francia) vs Torres Novas (Portugal): Fréjus (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-frejus-fr-vs-torres-novas-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-frejus-fr-vs-torres-novas-pt> |
+| [Venta en Fréjus (Francia) vs Toulon (Francia): Fréjus (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-frejus-vs-toulon.html) | <https://www.aptologia.com/estudios/comparar-venta-frejus-vs-toulon> |
 | [Venta en Fréjus (Francia) vs Varginha (Brasil): Fréjus (Francia) es 4,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-frejus-fr-vs-varginha-br.html) | <https://www.aptologia.com/estudios/comparar-venta-frejus-fr-vs-varginha-br> |
 | [Venta en Fréjus (Francia) vs Versailles (Francia): Versailles (Francia) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-frejus-vs-versailles.html) | <https://www.aptologia.com/estudios/comparar-venta-frejus-vs-versailles> |
 | [Venta en Fréjus (Francia) vs Vicente López (Argentina): Fréjus (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-frejus-fr-vs-vicente-lopez-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-frejus-fr-vs-vicente-lopez-ar> |

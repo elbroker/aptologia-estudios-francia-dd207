@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia (5242 estudios abiertos de Aptología)
+# Estudios de vivienda: Francia (5243 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-francia-dd207/
 
@@ -3499,6 +3499,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Le Mans (Francia) vs Maipú (Argentina): Le Mans (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-le-mans-fr-vs-maipu-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-maipu-ar> |
 | [Venta en Le Mans (Francia) vs Mar Azul (Argentina): Le Mans (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-le-mans-fr-vs-mar-azul-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-mar-azul-ar> |
 | [Venta en Le Mans (Francia) vs Marco de Canaveses (Portugal): Marco de Canaveses (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-le-mans-fr-vs-marco-de-canaveses-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-marco-de-canaveses-pt> |
+| [Venta en Le Mans (Francia) vs Metz (Francia): Metz (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-le-mans-vs-metz.html) | <https://www.aptologia.com/estudios/comparar-venta-le-mans-vs-metz> |
 | [Venta en Le Mans (Francia) vs Miramar (Argentina): Le Mans (Francia) es 2,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-le-mans-fr-vs-miramar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-miramar-ar> |
 | [Venta en Le Mans (Francia) vs Moreno (Argentina): Le Mans (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-le-mans-fr-vs-moreno-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-moreno-ar> |
 | [Venta en Le Mans (Francia) vs Nazaré (Portugal): Nazaré (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-francia-dd207/comparar-venta-le-mans-fr-vs-nazare-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-le-mans-fr-vs-nazare-pt> |
